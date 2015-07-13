@@ -37,3 +37,8 @@ Also useful: http://www.brucelindbloom.com/index.html?ColorDifferenceCalc.html
 http://colormine.org/delta-e-calculator/
 
 I honestly didn't have enough time to figure out what sort of impact the illuminant and the observer have on the calculations, so I just went with what seems to be the default -- illuminant: D65, observer: 2 degrees
+
+
+***
+
+I have a small, basic list of next steps (2 bugs and a few improvements) in the project's issues section.
